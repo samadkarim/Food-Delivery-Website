@@ -1,0 +1,12 @@
+# Node / React / Parcel
+node_modules/
+.parcel-cache/
+dist/
+.cache/
+.tmp/
+coverage/
+*.log
+.env
+.DS_Store
+Thumbs.db
+
